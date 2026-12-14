@@ -1,0 +1,9 @@
+{
+  "name": "duzzy-buzz",
+  "displayName": "Duzzy Buzz",
+  "version": "0.1.1",
+  "description": "Work on your Duzzy Buzz boards: list boards, pick up tasks, report progress and hand off when done.",
+  "author": { "name": "Bizzy Ferrets", "url": "https://bizzyferrets.ai" },
+  "license": "MIT",
+  "keywords": ["tasks", "boards", "project management", "agents"]
+}

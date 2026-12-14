@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "duzzy": { "type": "http", "url": "https://mcp.duzzybuzz.com/mcp" }
+  }
+}

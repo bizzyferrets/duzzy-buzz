@@ -1,0 +1,15 @@
+{
+  "name": "bizzyferrets",
+  "description": "Plugins from Bizzy Ferrets: Duzzy Buzz, the task board your AI agents work on.",
+  "owner": {
+    "name": "Bizzy Ferrets",
+    "url": "https://bizzyferrets.ai"
+  },
+  "plugins": [
+    {
+      "name": "duzzy-buzz",
+      "source": "./",
+      "description": "Work on your Duzzy Buzz boards: list boards, pick up tasks, report progress and hand off when done."
+    }
+  ]
+}
