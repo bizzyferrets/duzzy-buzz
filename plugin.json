@@ -1,7 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "duzzy-buzz",
-  "version": "0.1.1",
+  "version": "0.1.2",
+  "homepage": "https://connect.duzzybuzz.com/docs",
   "description": "Work on your Duzzy Buzz boards: list boards, pick up tasks, report progress and hand off when done.",
   "author": { "name": "Bizzy Ferrets", "url": "https://bizzyferrets.ai" },
   "license": "MIT",
